@@ -1,3 +1,6 @@
+
+[![PyPI release](https://img.shields.io/pypi/v/max-training-framework.svg)](https://pypi.org/project/max-training-framework/)
+
 ## Prerequisites
 
 ```
@@ -16,7 +19,12 @@ $ python setup.py sdist
 $ twine check dist/*
 ```
 
-## Publish to test.pypi.org
+## Publish on test.pypi.org
 ```
 $ twine upload --repository-url https://test.pypi.org/legacy/ dist/*
+```
+
+## Publish on pypi.org
+```
+$ twine upload dist/*
 ```
